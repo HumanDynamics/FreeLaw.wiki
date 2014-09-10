@@ -2,8 +2,16 @@ This show how to transform from current XML to target format.
 
 Example Section: 17-10.1 regulating the permitting of food trucks
 
-Start with: https://github.com/HumanDynamics/FreeLaw/blob/master/BostonCode_2014-XMLversion01/XML/0-0-0-5477.xml
+https://github.com/HumanDynamics/FreeLaw/blob/master/BostonCode_2014-XMLversion01/XML/0-0-0-5477.xml#L1360
 
+same as:
+
+http://www.amlegal.com/nxt/gateway.dll/Massachusetts/boston/cityofbostonmunicipalcode?f=templates$fn=default.htm$3.0$vid=amlegal:boston_ma
+
+We want this to express according to the Washington, DC format, here:
+https://github.com/JoshData/dc-code-prototype/blob/gh-pages/README.md
+
+And eventually 
 
 <RECORD id="0-0-0-5704" number="7240" version="224">
 					<HEADING> 17-10.1 Definitions.</HEADING>
