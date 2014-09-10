@@ -4,7 +4,7 @@ Example Section: 17-10.1 regulating the permitting of food trucks
 
 Start with: https://github.com/HumanDynamics/FreeLaw/blob/master/BostonCode_2014-XMLversion01/XML/0-0-0-5477.xml
 
----
+
 <RECORD id="0-0-0-5704" number="7240" version="224">
 					<HEADING> 17-10.1 Definitions.</HEADING>
 					<PARA>
