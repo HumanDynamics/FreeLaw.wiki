@@ -3,6 +3,7 @@
 ##### DC XML Format-
 
 The format followed by DC is like the following:
+
 `<level type="section">`
   `<num>(Chapter#-Section#)</num>`
   `<heading>(Heading will go here)</heading>`
