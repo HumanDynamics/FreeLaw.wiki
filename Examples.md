@@ -4,7 +4,7 @@
 
 The format followed by DC is like the following:
 
-> <level type="section">`
+> '<level type="section">`
 >   `<num>(Chapter#-Section#)</num>`
 >   `<heading>(Heading will go here)</heading>`
 >   `<text>(The body of the code goes here)</text>`
@@ -14,7 +14,7 @@ The format followed by DC is like the following:
 >       `<text>(Annotation text comes here)</text>`
 >     `</level>`
 >   `</level>`
-> `</level>
+> `</level>'
 
 
 
