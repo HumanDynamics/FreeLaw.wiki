@@ -56,3 +56,5 @@ Dog
 <Level Num = "17.10.5.1.1" Heading = "no" Text "yes" ID = "1234567890qwertyzxcvbnm"> 
 A Dog is a K9 animal that we all love. 
 </Level>
+
+A potential problem we foresee with this method is the case when the header and text are on the same line. In such a case, the current schema doesn't allow for the header and text to be distinguishable. We propose that headers should strictly be in a different level than the text. However, we shall explore possibilities to accommodate for this issue.
