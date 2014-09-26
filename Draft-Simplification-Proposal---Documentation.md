@@ -28,4 +28,3 @@ The schema reflecting the simplification proposal looks as follows:
 </schema>
 ```
 
-A potential problem we foresee with this method is the case when the header and text are on the same line. In such a case, the current schema doesn't allow for the header and text to be distinguishable. We propose that headers should strictly be in a different level than the text. However, we shall explore possibilities to accommodate for this issue.
