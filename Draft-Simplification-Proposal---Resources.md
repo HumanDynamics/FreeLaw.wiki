@@ -26,3 +26,6 @@
 
 * http://uscode.house.gov/download/download.shtml
   * USLM Schema and Stylesheet download link.
+
+* http://www.freeformatter.com/xml-validator-xsd.html
+  * Allows for online XML file validations against the Schema.
