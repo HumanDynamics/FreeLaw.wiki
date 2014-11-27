@@ -5,4 +5,7 @@ For more info on our System Rules approach and related IAuth approach see:
 * In PDS context, see: http://openpds.media.mit.edu/#rules  and also:
 * https://github.com/HumanDynamics/SystemRules/blob/master/Model_Personal_Data_System_Rules.md
 
-For more info on this, check out our partner's wiki and corresponding dev environment at: http://commonaccord.org/index.php?action=source&file=/IAuth/Rules/DataRules.md 
+For more info on this, check out our partner's wiki and corresponding dev environment at: 
+https://github.com/CommonAccord/commonaccord/wiki/MIT-Media-Lab---Human-Dynamics---System-Rules  
+and at:
+http://commonaccord.org/index.php?action=source&file=/IAuth/Rules/DataRules.md 
