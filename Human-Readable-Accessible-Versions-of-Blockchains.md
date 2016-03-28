@@ -1,0 +1,4 @@
+If Blockchains are to be relied on for high value, mission critical, sensitive and other important transactions, then an authoritative human readable version of the entire blockchain should be readily accessible by any auditor or other person who wishes to inspect it.  A UTF-8 version in CSV, JSON, etc formats is also important to enable any person to do basic analytics on the blockchain itself.
+
+Here is an inquiry and some ideas on how to find or create such a version of the Ethereum Blockchain: 
+* https://www.reddit.com/r/ethereum/comments/4c3gsa/finding_or_creating_entire_ethereum_blockchain_in
