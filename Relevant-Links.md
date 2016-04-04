@@ -1,3 +1,9 @@
+# Dynamic Contract Cards
+For the IAutg project this is how a card looks -> https://github.com/LegalComponents/IAuth/blob/feature/bootstrap4/views/account/blox/google.jade
+Its is jade template, a standard node template which node can render.
+
+The trouble is, having the contact in json format which in turn will be translated to this jade template and rendered.  This is how a card is included. -> https://github.com/LegalComponents/IAuth/blob/feature/bootstrap4/views/account/profile.jade#L13
+
 # Ted Nelson and Transclusion of Distributed Content
 
 ## Concept of Transclusion:
